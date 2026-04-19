@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ডিজিটাল এক্সপার্ট - আপনার অনলাইন পার্টনার</title>
+    <style>
+        /* CSS দিয়ে কালারিং ডিজাইন */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { scroll-behavior: smooth; }
+        
+        /* নেভিগেশন বার */
+        nav { background: #2d3436; padding: 20px; position: fixed; width: 100%; top: 0; z-index: 1000; display: flex; justify-content: space-around; }
+        nav a { color: white; text-decoration: none; font-weight: bold; margin: 0 15px; transition: 0.3s; }
+        nav a:hover { color: #00cec9; }
+
+        /* সেকশন ডিজাইন */
+        section { padding: 100px 20px; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+
+        /* ১. হোম পেজ (হোম) */
+        #home { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; }
+        h1 { font-size: 3rem; margin-bottom: 20px; }
+
+        /* ২. সার্ভিস পেজ */
+        #services { background: #f1f2f6; }
+        .card-container { display: flex; gap: 20px; margin-top: 30px; flex-wrap: wrap; justify-content: center; }
+        .card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); width: 250px; }
+
+        /* ৩. পোর্টফোলিও */
+        #portfolio { background: #ffeaa7; }
+        .work { width: 300px; height: 200px; background: #fab1a0; margin: 10px; display: inline-block; line-height: 200px; border-radius: 10px; font-weight: bold; }
+
+        /* ৪. আমাদের সম্পর্কে (About) */
+        #about { background: #55efc4; }
+
+        /* ৫. যোগাযোগ (Contact) */
+        #contact { background: #fab1a0; }
+        form { display: flex; flex-direction: column; width: 300px; gap: 10px; }
+        input, textarea { padding: 10px; border-radius: 5px; border: none; }
+        button { padding: 10px; background: #2d3436; color: white; border: none; cursor: pointer; border-radius: 5px; }
+
+        footer { background: #2d3436; color: white; padding: 20px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#home">হোম</a>
+        <a href="#services">সার্ভিস</a>
+        <a href="#portfolio">পোর্টফোলিও</a>
+        <a href="#about">আমাদের সম্পর্কে</a>
+        <a href="#contact">যোগাযোগ</a>
+    </nav>
+
+    <!-- ১. হোম সেকশন -->
+    <section id="home">
+        <h1>ডিজিটাল যুগে আপনাকে স্বাগতম</h1>
+        <p>আমরা আপনার ব্যবসার জন্য আধুনিক ওয়েবসাইট ও মার্কেটিং সেবা দেই।</p>
+    </section>
+
+    <!-- ২. সার্ভিস সেকশন -->
+    <section id="services">
+        <h2>আমাদের সেবাসমূহ</h2>
+        <div class="card-container">
+            <div class="card"><h3>ওয়েব ডিজাইন</h3></div>
+            <div class="card"><h3>গ্রাফিক্স ডিজাইন</h3></div>
+            <div class="card"><h3>ডিজিটাল মার্কেটিং</h3></div>
+        </div>
+    </section>
+
+    <!-- ৩. পোর্টফোলিও সেকশন -->
+    <section id="portfolio">
+        <h2>আমাদের কাজ</h2>
+        <div class="work">প্রজেক্ট ১</div>
+        <div class="work">প্রজেক্ট ২</div>
+        <div class="work">প্রজেক্ট ৩</div>
+    </section>
+
+    <!-- ৪. সম্পর্কে সেকশন -->
+    <section id="about">
+        <h2>আমাদের সম্পর্কে জানুন</h2>
+        <p>আমরা গত ৫ বছর ধরে বিশ্বস্ততার সাথে কাজ করছি। আমাদের টিম অত্যন্ত দক্ষ।</p>
+    </section>
+
+    <!-- ৫. যোগাযোগ সেকশন -->
+    <section id="contact">
+        <h2>যোগাযোগ করুন</h2>
+        <form>
+            <input type="text" placeholder="আপনার নাম">
+            <input type="email" placeholder="ইমেইল">
+            <textarea placeholder="আপনার বার্তা"></textarea>
+            <button type="button" onclick="alert('ধন্যবাদ! আপনার বার্তা পাঠানো হয়েছে।')">সাবমিট</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; ২০২৪ ডিজিটাল এক্সপার্ট | সর্বস্বত্ব সংরক্ষিত</p>
+    </footer>
+
+</body>
+</html>
